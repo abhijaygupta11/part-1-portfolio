@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhijay Gupta | Portfolio</title>
+    <style>
+        /* --- THEME CONFIGURATION --- */
+        :root {
+            --bg-color: #050505;          /* Deepest Black */
+            --card-bg: #111111;           /* Dark Grey Panel */
+            --text-primary: #ffffff;      /* White */
+            --text-secondary: #aaaaaa;    /* Soft Grey */
+            --accent: #333333;            /* Borders */
+            --highlight: #e0e0e0;         /* Hover brightness */
+            --transition: 0.4s ease;
+        }
+
+        /* --- GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        
+        /* --- NAVIGATION --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 40px;
+            background: rgba(5, 5, 5, 0.95);
+            border-bottom: 1px solid var(--accent);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .logo { 
+            font-size: 1.2rem; 
+            font-weight: 700; 
+            letter-spacing: 2px; 
+            text-transform: uppercase;
+        }
+
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { font-size: 0.9rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px; }
+        .nav-links a:hover { color: var(--text-primary); }
+
+        /* --- SECTIONS --- */
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 10px; font-weight: 300; }
+        h2 { font-size: 2rem; margin-bottom: 40px; border-left: 4px solid var(--text-secondary); padding-left: 20px; }
+        p { color: var(--text-secondary); margin-bottom: 20px; max-width: 800px; }
+
+        /* --- HOME / ABOUT SECTION --- */
+        #home {
+            background: radial-gradient(circle at top right, #1a1a1a 0%, var(--bg-color) 60%);
+        }
+
+        .bio-text p {
+            font-size: 1.05rem;
+            margin-bottom: 25px;
+        }
+
+        .highlight-text { color: var(--text-primary); font-weight: 500; }
+
+        /* --- PROJECTS SECTION --- */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--accent);
+            border-radius: 12px;
+            padding: 25px;
+            transition: var(--transition);
+            opacity: 0;
+            animation: fadeIn 1s forwards;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: #666;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+        }
+
+        .project-card video {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #222;
+            background: #000;
+        }
+
+        .project-card h3 { margin-bottom: 10px; color: var(--text-primary); }
+
+        /* --- CONTACT SECTION --- */
+        #contact {
+            text-align: center;
+            align-items: center;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 40px;
+            border: 1px solid var(--text-primary);
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            border-radius: 50px;
+        }
+
+        .contact-btn:hover {
+            background: var(--text-primary);
+            color: var(--bg-color);
+            transform: scale(1.05);
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            section { padding: 80px 20px; }
+            nav { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Abhijay Gupta</div>
+        <ul class="nav-links">
+            <li><a href="#home">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>Hello, I'm Abhijay.</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 40px;">Aspiring AI Entrepreneur & Developer</p>
+        
+        <div class="bio-text">
+            <p>
+                My name is <span class="highlight-text">Abhijay Gupta</span> and I want to create a business that will mainly focus on the advancements of AI. If I want to do this, I have to first learn programming and the different languages. This will help me further proceed on my goal. This is my career choice because I have always been interested in computers and the new use of AI will further this to the next level, and I want to be part of it.
+            </p>
+            <p>
+                One of my strengths is that I am <span class="highlight-text">quickly able to learn new things</span> and be able to utilize them. This is helpful because when I am working on something new I can be able to learn new things fast and be able to apply it. This allows me to understand and work with the team.
+            </p>
+            <p>
+                I enjoy learning and making programming projects. For example, in my coding class in which I learn Python, I used my skills from the class to build a small game with my teammates. I also worked on school projects which helped me learn to work with a team to make an app work. These experiences taught me how to work well with a team and keep trying different ways to find a solution.
+            </p>
+            <p>
+                Thanks for taking the time to read about me and my goals. I hope this gives you an idea of my goals and passions, and helps me further my development. Feel free to check out the rest of my site to see my projects and learn more about me.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Selected Projects</h2>
+        <div class="project-grid">
+            
+            <div class="project-card">
+                <video controls>
+                    <source src="Pizza by The Slice.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <h3>Pizza by The Slice</h3>
+                <p>
+                    The objective of this project was to calculate the total cost of a pizza based on the price per slice. 
+                    By determining the cost of each slice and the area, the project calculates the overall price effectiveness. 
+                    This demonstrates how math is used to calculate real-world costs.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <video controls>
+                    <source src="Live Savers.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <h3>Live Savers (Emergency Drills)</h3>
+                <p>
+                    The main idea of this project is to create an app that provides clear instructions on what to do during 
+                    different types of natural disasters and emergency situations, such as fires, earthquakes, tornadoes, 
+                    and intruder alerts. It helps users learn actions they can take to stay safe.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p>
+            I am currently open to discussing new opportunities, collaborations, or simply chatting about the future of AI.
+        </p>
+        
+        <a href="mailto:abhijaygupta11@gmail.com" class="contact-btn">
+            abhijaygupta11@gmail.com
+        </a>
+
+        <br><br><br>
+        <p style="font-size: 0.8rem; opacity: 0.5;">&copy; 2024 Abhijay Gupta. Built with vanilla HTML & CSS.</p>
+    </section>
+
+</body>
+</html>
